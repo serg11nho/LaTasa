@@ -1,0 +1,13 @@
+{
+  // Nombre del Worker en Cloudflare. Forma parte de la dirección: NOMBRE.TU-USUARIO.workers.dev
+  // Importante: si ya tienes un Worker desplegado con otro nombre y quieres actualizar ESE,
+  // pon aquí exactamente ese nombre. Si pones uno distinto, Cloudflare crea un Worker nuevo
+  // con una dirección nueva.
+  "name": "latasa",
+
+  // Archivo donde empieza el código
+  "main": "worker.js",
+
+  // Fija la versión del entorno de Cloudflare, para que futuras actualizaciones no rompan la app
+  "compatibility_date": "2026-12-01"
+}
